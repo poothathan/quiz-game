@@ -1,0 +1,191 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center; 
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(0deg, #74276c, #c53364, #fd8263);
+  color: white;
+  display: flex;
+  place-items: center;
+}
+
+input[type=number], select {
+  width: 200px;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid black;
+  border-radius: 4px;
+  box-sizing: border-box;
+  background-color: white;
+  color: 2px solid black;
+}
+/* 
+input[type='radio']:active {
+  width: 15px;
+  height: 15px;
+  border-radius: 20px;
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: #d1d3d1;
+  content: '';
+  display: inline-block;
+  visibility: visible;
+  border: 1px solid gray;
+}
+
+input[type='radio']:checked:after {
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: #c53364;
+  content: '';
+  display: inline-block;
+  visibility: visible;
+  border: 1px solid gray;
+} */
+
+/* head{
+  color: linear-gradient(0deg, #74276c, #c53364, #fd8263);
+} */
+
+button {
+  width: 180px;
+  background-image: linear-gradient(0deg, #74276c, #c53364, #fd8263);
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+label {
+	cursor: pointer;
+	display: block;
+	padding: 10px;
+	margin: 3px;
+  display: inline;
+  color: black;
+}
+
+.gradient-text {
+  background: black;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  background-color: white;
+  box-shadow: 40px 40px 40px 4px rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: 700px;
+  border-radius: 20px;
+  height: 450px;
+  padding: 20px; 
+}
+
+.scroll {
+  margin-top: 10px;
+  height: 440px;
+  overflow-y: scroll;
+  scrollbar-color: #c53364 white ;
+}
+
+.part {
+  margin-top: 40px;
+  border-radius: 20px;
+  /* padding-bottom: 5px; */
+  text-align: start;
+  padding-left: 200px;
+}
+
+
+.alignment {
+  margin: 2%;
+  display: flex;    
+  flex-direction:row;
+}
+
+.alignment input {
+  margin-left: 20%;
+  margin-top: -10px;
+  width: 3%;
+  
+}
+
+.alignment label {
+  width: 50%;
+  padding: 12px;
+}
+
+/* The container */
+.container {
+  display: inline;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Hide the browser's default radio button */
+.container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Create a custom radio button */
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 18px;
+  width: 18px;
+  background-color:#d1d3d1;
+  border-radius: 50%;
+}
+
+/* On mouse-over, add a grey background color */
+.container:hover input ~ .checkmark {
+  background-color: #d1d3d1;
+}
+
+/* When the radio button is checked, add a blue background */
+.container input:checked ~ .checkmark {
+  background-color: #c53364;
+}
+
+/* Create the indicator (the dot/circle - hidden when not checked) */
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Show the indicator (dot/circle) when checked */
+.container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+/* Style the indicator (dot/circle) */
+.container .checkmark:after {
+ 	top: 6px;
+	left: 6px;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: white;
+}
